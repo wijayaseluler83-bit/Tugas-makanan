@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rasa Pramartha - Authentic Padang Food</title>
+    <style>
+        /* General Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff; /* White background */
+            color: #333;
+        }
+
+        /* Orange theme with red accents */
+        header, nav, .hero, .menu-item button {
+            background-color: #FFA500; /* Orange */
+        }
+        .btn-order {
+            background-color: #FF0000; /* Red accent */
+            color: #ffffff;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .btn-order:hover {
+            background-color: #CC0000; /* Darker red on hover */
+        }
+        a {
+            color: #FFA500; /* Orange links */
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            padding: 20px;
+            color: #ffffff;
+        }
+        nav {
+            background-color: #FFA500;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #ffffff;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        /* Sections */
+        section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+        .hero {
+            background-image: url(); /* Replace with an actual image of Padang food */
+            background-size: cover;
+            background-position: center;
+            color: #ffffff;
+            padding: 100px 20px;
+        }
+        .hero h1, .hero p {
+            text-shadow: 1px 1px 2px #000;
+        }
+
+        /* Menu Section */
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .menu-item {
+            background-color: #f9f9f9;
+            border: 1px solid #FFA500;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .menu-item img {
+            width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+        .menu-item h3 {
+            color: #FFA500;
+        }
+        .menu-item p {
+            color: #666;
+        }
+
+        /* About and Contact Sections */
+        .about-us, .contact {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .contact a {
+            display: block;
+            margin: 10px 0;
+            font-size: 18px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #FFA500;
+            color: #ffffff;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+            .menu {
+                grid-template-columns: 1fr;
+            }
+            .hero {
+                padding: 60px 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Rasa Pramartha</h1>
+        <p>Authentic Taste from the Land of Minang</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <h2>Welcome to Rasa Pramartha</h2>
+            <p>Experience the rich and spicy flavors of traditional Padang cuisine, straight from West Sumatra. Our dishes are prepared with fresh ingredients and authentic recipes.</p>
+        </section>
+
+        <section id="menu">
+            <h2>Our Menu</h2>
+            <p>Explore our selection of 10 authentic Padang dishes. Each one is a burst of flavor!</p>
+            <div class="menu">
+                <!-- 10 Padang Dishes -->
+                <div class="menu-item">
+                    <img src="https://klasika.kompas.id/wp-content/uploads/2024/08/Rendang-1-e1724229854949.webp" alt="Rendang"> <!-- Replace with actual image paths -->
+                    <h3>Rendang</h3>
+                    <p>Spicy beef stew cooked in coconut milk and spices.</p>
+                    <p>Price: $12.00</p>
+                    <button class="btn-order" onclick="window.location.href='https://wa.me/1234567890?text=I%20want%20to%20order%20Rendang'">Order Now</button>
+                </div>
+                <div class="menu-item">
+                    <img src="https://cobisnis.com/wp-content/uploads/2025/07/IMG-20250707-WA0034.jpg" alt="Ayam Pop">
+                    <h3>Ayam Pop</h3>
+                    <p>Fried chicken with a crispy coating and aromatic spices.</p>
+                    <p>Price: $10.00</p>
+                    <button class="btn-order" onclick="window.location.href='https://wa.me/1234567890?text=I%20want%20to%20order%20Ayam%20Pop'">Order Now</button>
+                </div>
+                <div class="menu-item">
+                    <img src="https://asset.kompas.com/crops/sOuyO86K4EXjTCRmHWBd4caSFKc=/38x72:838x605/1200x800/data/photo/2022/04/02/6247cfd4495ba.jpg" alt="Dendeng Balado">
+                    <h3>Dendeng Balado</h3>
+                    <p>Fried beef with spicy chili sauce.</p>
+                    <p>Price: $11.00</p>
+                    <button class="btn-order" onclick="window.location.href='https://wa.me/1234567890?text=I%20want%20to%20order%20Dendeng%20Balado'">Order Now</button>
+                </div>
+                <div class="menu-item">
+                    <img src="https://www.dapurkobe.co.id/wp-content/uploads/gulai-ikan-pedas.jpg" alt="Gulai Ikan">
+                    <h3>Gulai Ikan</h3>
+                    <p>Fish curry with turmeric and lemongrass.</p>
+                    <p>Price: $9.00</p>
+                    <button class="btn-order" onclick="window.location.href='https://wa.me/1234567890?text=I%20want%20to%20order%20Gulai%20Ikan'">Order Now</button>
+                </div>
+                <div class="menu-item">
+                    <img src="https://buckets.sasa.co.id/v1/AUTH_Assets/Assets/p/website/medias/page_medias/sate_padang.jpg" alt="Sate Padang">
+                    <h3>Sate Padang</h3>
+                    <p>Grilled beef skewers with peanut sauce.</p>
+                    <p>Price: $8.00</p>
+                    <button class="btn-order" onclick="window.location.href='https://wa.me/1234567890?text=I%20want%20to%20order%20Sate%20Padang'">Order Now</button>
+                </div>
+                <div class="menu-item">
+                    <img src="https://www.dapurkobe.co.id/wp-content/uploads/sup-ikan-asam-pedas.jpg" alt="Asam Pedas">
+                    <h3>Asam Pedas</h3>
+                    <p>Sour and spicy fish soup.</p>
+                    <p>Price: $10.00</p>
+                    <button class="btn-order" onclick="window.location.href='https://wa.me/1234567890?text=I%20want%20to%20order%20Asam%20Pedas'">Order Now</button>
+                </div>
+                <div class="menu-item">
+                    <img src="https://assets.unileversolutions.com/recipes-v3/257790-default.jpg?im=AspectCrop=(767,489);Resize=(767,489)" alt="Kalio">
+                    <h3>Kalio</h3>
+                    <p>Spicy chicken or beef curry with coconut milk.</p>
+                    <p>Price: $11.00</p>
+                    <button class="btn-order" onclick="window.location.href='https://wa.me/1234567890?text=I%20want%20to%20order%20Kalio'">Order Now</button>
+                </div>
+                <div class="menu-item">
+                    <img src="https://asset.kompas.com/crops/n8tnwCOOv_OJbFEotgjNaN7WF7E=/0x0:1000x667/1200x800/data/photo/2021/03/19/60538b2063395.jpg" alt="Palai Ikan">
+                    <h3>Palai Ikan</h3>
+                    <p>Grilled fish wrapped in banana leaves.</p>
+                    <p>Price: $9.00</p>
+                    <button class="btn-order" onclick="window.location.href='https://wa.me/1234567890?text=I%20want%20to%20order%20Palai%20Ikan'">Order Now</button>
+                </div>
+                <div class="menu-item">
+                    <img src="https://jnewsonline.com/wp-content/uploads/2024/10/soto-padang.jpg" alt="Soto Padang">
+                    <h3>Soto Padang</h3>
+                    <p>Herbal beef soup with vermicelli.</p>
+                    <p>Price: $8.00</p>
+                    <button class="btn-order" onclick="window.location.href='https://wa.me/1234567890?text=I%20want%20to%20order%20Soto%20Padang'">Order Now</button>
+                </div>
+                <div class="menu-item">
+                    <img src="https://assets.unileversolutions.com/recipes-v3/238136-default.jpg?im=AspectCrop=(767,489);Resize=(767,489)" alt="Gulai Ayam">
+                    <h3>Gulai Ayam</h3>
+                    <p>Chicken curry with rich spices.</p>
+                    <p>Price: $10.00</p>
+                    <button class="btn-order" onclick="window.location.href='https://wa.me/1234567890?text=I%20want%20to%20order%20Gulai%20Ayam'">Order Now</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-us">
+            <h2>About Us</h2>
+            <p>Rasa Pramartha is a family-owned restaurant dedicated to bringing the authentic flavors of Padang cuisine to your table. Originating from West Sumatra, our chefs use traditional recipes passed down through generations, ensuring every dish is fresh, spicy, and full of heart. We opened our doors in 2010 and have been serving the community with love ever since.</p>
+            <p>Our mission is to share the cultural heritage of Minangkabau people through food, creating an inviting atmosphere for everyone.</p>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2>Contact Us</h2>
+            <p>We're here to serve you! Visit us or reach out via our social media.</p>
+            <p><strong>Address:</strong> r34 Padang Street, Bahapal, Indonesia</p>
+            <p><strong>Phone:</strong> +62 999 9999 (WhatsApp for orders)</p>
+            <p><strong>Email:</strong> info@rasaminang.com</p>
+            <a href="https://wa.me/1234567890" target="_blank">Chat with us on WhatsApp</a>
+            <a href="https://instagram.com/rasaminang" target="_blank">Follow us on Instagram</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Rasa Pramartha. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
